@@ -1,0 +1,14 @@
+{
+  "entry": ["/opt/harness/codex/codex", "app-server"],
+  "probe": {
+    "send": [
+      {"id": 0, "method": "initialize",
+       "params": {"clientInfo": {"name": "matrix", "title": "matrix", "version": "1"}}},
+      {"method": "initialized"},
+      {"id": 1, "method": "command/exec",
+       "params": {"command": ["/bin/sh", "-c", "cat /task/id; . /etc/os-release; echo $ID"],
+                  "sandboxPolicy": {"type": "dangerFullAccess"}}}
+    ],
+    "expect": "{\"id\":1,"
+  }
+}

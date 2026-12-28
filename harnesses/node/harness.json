@@ -1,0 +1,2 @@
+{"entry": ["/opt/harness/node/lib/ld.so", "--library-path", "/opt/harness/node/lib",
+           "/opt/harness/node/bin/node", "/opt/harness/node/agent.js"]}

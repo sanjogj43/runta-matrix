@@ -1,0 +1,2 @@
+{"entry": ["/opt/harness/python/lib/ld.so", "--library-path", "/opt/harness/python/lib",
+           "/opt/harness/python/bin/python3", "-I", "/opt/harness/python/agent.py"]}
